@@ -3,101 +3,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Elvania</title>
-
+    <title>Elvania - Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <nav>
-        <h2>Portfolio</h2>
-
+        <h2>Elvania</h2>
         <ul>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li> 
             <li><a href="#contact">Contact</a></li>
         </ul>
+         <button id="darkModeToggle" class="dark-mode-btn" aria-label="Toggle Dark Mode">
+        🌙
+    </button>
     </nav>
 
+    <!-- HERO -->
     <section class="hero">
-
         <img src="images/profile.jpg" alt="Profile">
-
-        <h1>Elvania</h1>
-
-        <p>
-            Mahasiswa Sistem Informasi
-        </p>
-
-        <a href="assets/cv.pdf" download>
-            Download CV
-        </a>
-
+        <h1>Hi, I'm Elvania 👋</h1>
+        <h3>Information Systems Student</h3>
+        <p>Passionate in Web Development, Data Analysis, and Software Quality Assurance.</p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="assets/CV_ELVANIA PRANISTI.pdf" class="btn-outline">Download CV</a>
+        </div>
     </section>
 
+    <!-- ABOUT -->
     <section id="about">
-
-        <h2>Tentang Saya</h2>
-
-        <p>
-            Saya adalah mahasiswa Sistem Informasi yang memiliki minat pada
-            Web Development, UI/UX, Data Analysis, dan Quality Assurance.
-        </p>
-
+        <h2>About Me</h2>
+        <p>Saya adalah mahasiswa Sistem Informasi Universitas Atma Jaya Yogyakarta yang memiliki minat pada pengembangan aplikasi web, analisis data, dan software quality assurance. Saya memiliki pengalaman mengembangkan aplikasi menggunakan Next.js, TypeScript, PostgreSQL, serta melakukan penelitian UX dan analisis sentimen berbasis AI.</p>
     </section>
 
+        <!-- SKILLS - VERSION SEDERHANA -->
     <section id="skills">
-
         <h2>Skills</h2>
-
         <div class="skill-list">
+            <!-- Technical -->
             <span>HTML</span>
             <span>CSS</span>
             <span>JavaScript</span>
+            <span>TypeScript</span>
             <span>React</span>
             <span>Next.js</span>
-            <span>SQL</span>
+            <span>Tailwind CSS</span>
+            <span>Node.js</span>
+            <span>PostgreSQL</span>
             <span>Git</span>
+            <span>GitHub</span>
+            <span>Figma</span>
+            
+            <!-- Information Systems & Management -->
+            <span>Manajemen Proyek Sistem Informasi</span>
+            <span>SAP</span>
+            <span>Perencanaan Strategis SI</span>
+            <span>Manajemen Layanan TI</span>
+            <span>Analisis Media Sosial</span>
+            
+            <!-- Data & Analytics -->
+            <span>Data Analysis</span>
+            <span>Power BI</span>
+            <span>Tableau</span>
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Social Media Analytics</span>
+            
+            <!-- Quality & Research -->
+            <span>Software Quality Assurance</span>
+            <span>UI/UX Research</span>
+            <span>UEQ Method</span>
         </div>
-
     </section>
 
+    <!-- PROJECTS -->
     <section id="projects">
-
-        <h2>Projects</h2>
-
+        <h2>Featured Projects</h2>
         <div class="projects">
-
             <div class="card">
-                <img src="images/project1.png">
+                <img src="images/profile1.jpg" alt="Noona Florist">
                 <h3>Noona Florist</h3>
-                <p>E-Commerce bunga dengan Next.js</p>
+                <p>E-Commerce florist menggunakan Next.js, TypeScript, PostgreSQL, Authentication, Wishlist, dan Cart.</p>
+                <div class="card-buttons">
+                    <a href="https://nextjs-uas-lac.vercel.app/" target="_blank" class="btn-demo">🌐 Live Demo</a>
+                    <a href="#" class="btn-github">💻 GitHub</a>
+                </div>
             </div>
-
             <div class="card">
-                <img src="images/project2.png">
-                <h3>Sentiment Analysis</h3>
-                <p>Analisis Sentimen Instagram</p>
+                <img src="images/profile2.jpg" alt="SPWO POS">
+                <h3>SPWO - POS PettyCash</h3>
+                <p>Sistem Point of Sale (POS) untuk manajemen petty cash, dilengkapi dengan fitur transaksi, laporan keuangan, dan manajemen kas berbasis web.</p>
+                <div class="card-buttons">
+                    <a href="https://spwo-warung-oyako.vercel.app/" target="_blank" class="btn-demo">🌐 Live Jurnal</a>
+                    <a href="#" class="btn-github">💻 GitHub</a>
+                </div>
             </div>
-
+            <div class="card">
+                <img src="images/profile3.jpg" alt="UX Research">
+                <h3>UX Research</h3>
+                <p>Evaluasi pengalaman pengguna TikTok dan YouTube menggunakan metode UEQ.</p>
+                <div class="card-buttons">
+                    <a href="https://ojs.uajy.ac.id/index.php/konstelasi/article/view/11917/4099" class="btn-demo"> Live Jurnal</a>
+                </div>
+            </div>
         </div>
-
     </section>
 
+     <!-- CERTIFICATES -->
+<section id="certificates">
+    <h2>Certificates 📜</h2>
+    <div class="certificates-grid">
+        
+        <!-- Sertifikat 1: ISO/IEC 27001:2022 -->
+        <div class="cert-card">
+            <img src="images/certificate1.jpg" alt="ISO/IEC 27001:2022 Certificate">
+            <div class="cert-info">
+                <h3>ISO/IEC 27001:2022</h3>
+                <p>Information Security Management Systems</p>
+                <p class="cert-detail">Foundation Training Course</p>
+                <a href="images/certificate1.jpg" target="_blank" class="cert-link">🔍 View Certificate</a>
+            </div>
+        </div>
+        
+        <!-- Sertifikat 2: Tableau Fundamentals -->
+        <div class="cert-card">
+            <img src="images/certificate2.jpg" alt="Tableau Fundamentals Certificate">
+            <div class="cert-info">
+                <h3>Tableau Fundamentals</h3>
+                <p>Data Visualization & Analytics</p>
+                <p class="cert-detail">Tableau eLearning • 100% Complete</p>
+                <a href="images/certificate2.jpg" target="_blank" class="cert-link">🔍 View Certificate</a>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+    <!-- CONTACT -->
     <section id="contact">
-
         <h2>Contact</h2>
-
-        <p>Email: email@example.com</p>
-
-        <p>GitHub: github.com/username</p>
-
-        <p>LinkedIn: linkedin.com/in/username</p>
-
+        <div class="contact-box">
+            <p>📧 Email : elvaniapranisti1@email.com</p>
+            <p>💻 GitHub : <a href="https://github.com/elvania01" target="_blank">github.com/elvania01</a></p>
+            <p>🔗 LinkedIn : <a href="https://www.linkedin.com/in/elvania-pranisti-b42bb7304/" target="_blank">linkedin.com/in/elvania</a></p>
+        </div>
     </section>
+
+    <footer>
+        <p>© 2026 Elvania Portfolio | Built with HTML & CSS</p>
+    </footer>
 
     <script src="script.js"></script>
-
 </body>
 </html>
