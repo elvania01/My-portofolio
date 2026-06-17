@@ -350,37 +350,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // ==================== CONTACT FORM ====================
-    const contactBox = document.querySelector('.contact-box');
-    if (contactBox) {
-        // Cek apakah form sudah ada, jika belum buat
-        let contactForm = document.querySelector('.contact-form');
-        if (!contactForm) {
-            contactForm = document.createElement('form');
-            contactForm.className = 'contact-form';
-            contactForm.innerHTML = `
-                <h3 style="margin-bottom: 20px;">📨 Send me a message</h3>
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <textarea placeholder="Your Message" rows="4" required></textarea>
-                <button type="submit" class="btn">Send Message ✉️</button>
-            `;
-            contactBox.appendChild(contactForm);
-        }
-        
-        contactForm.addEventListener('submit', function(e) {
-            e.preventDefault();
-            const name = this.querySelector('input[type="text"]').value;
-            const email = this.querySelector('input[type="email"]').value;
-            const message = this.querySelector('textarea').value;
-            
-            // Simulasi pengiriman pesan
-            console.log('Message from:', name, 'Email:', email, 'Message:', message);
-            showNotification(`✨ Thank you ${name}! Message sent successfully. I'll reply soon!`, 'success');
-            this.reset();
-        });
-    }
-
     // ==================== PARALLAX EFFECT FOR HERO ====================
     const hero = document.querySelector('.hero');
     if (hero) {
